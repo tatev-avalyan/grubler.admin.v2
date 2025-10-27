@@ -1,0 +1,17 @@
+.notPublished {
+  background: repeating-linear-gradient(
+    45deg,
+    #fff,
+    #fff 10px,
+    #ededed 0,
+    #ededed 20px
+  );
+}
+.menu-table {
+  th,
+  td {
+    &:last-child {
+      padding-right: 0;
+    }
+  }
+}

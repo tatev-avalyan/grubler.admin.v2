@@ -1,0 +1,299 @@
+.register-page {
+  .background {
+    .divider {
+      background-repeat: no-repeat;
+      width: 2px;
+      height: 100vh;
+    }
+    .bg-left {
+      width: 50%;
+      background-color: #fcfcfc;
+    }
+    .bg-right {
+      background-color: #fcfcfc;
+      width: 50%;
+    }
+  }
+  .overlay {
+    display: flex;
+    position: absolute;
+    width: 100%;
+    top: 10%;
+    left: 0;
+    > div {
+      position: absolute;
+      text-align: center;
+      top: 50px;
+      width: 422px;
+      .big-logo {
+        display: block;
+        width: 190px;
+      }
+      .small-logo {
+        display: none;
+      }
+    }
+    .register-form {
+      .form-background {
+        .form-body {
+          .form-group {
+            .q-checkbox {
+              .q-checkbox__inner {
+                .q-checkbox__bg {
+                  color: #f27a00 !important;
+                }
+              }
+            }
+          }
+        }
+      }
+      > div {
+        margin: 25px;
+        box-shadow: 0px 2px 30px #9493b61a;
+        border-radius: 10px;
+        color: #ffffff;
+        padding: 25px 20px;
+        h1 {
+          font-weight: 600;
+          margin: 0;
+        }
+      }
+      .form-header {
+        line-height: 18px;
+        padding-top: 3px;
+      }
+      background-color: white;
+      height: 723px;
+      width: 438px;
+    }
+
+    form {
+      background-color: #ffffff;
+      margin-left: 10%;
+      border-radius: 10px;
+      background-repeat: no-repeat;
+      width: 410px;
+      .form-background {
+        background: #9493b6;
+      }
+
+      .q-field {
+        background: none;
+        .q-field__append {
+          border-left: none;
+          padding-left: 0;
+          padding-right: 0;
+          width: unset !important;
+          span {
+            font-size: 15px;
+            letter-spacing: 0;
+            color: #1a2d4c;
+          }
+        }
+      }
+
+      .form-input {
+        &.q-field--focused .q-field__control:after {
+          border: none;
+          transform: initial;
+        }
+        .q-field__control {
+          transition: 0.3s all;
+          background-color: #ffffff;
+          padding: 0 20px;
+          input,
+          i {
+            opacity: 0.5;
+          }
+          &:before {
+            border: none;
+          }
+          &:after {
+            border: none;
+          }
+        }
+        &.q-field--focused .q-field__control {
+          background-color: #ffffff;
+          input,
+          i {
+            color: #1c1d21;
+            opacity: 1;
+          }
+        }
+      }
+      .form-actions {
+        > span {
+          &:focus {
+            outline: none;
+            text-decoration: underline;
+          }
+        }
+        .btn-sign-in {
+          width: 142px;
+          height: 42px;
+          border-radius: 20px;
+        }
+      }
+      .sign-up-message {
+        font-size: 0.875rem;
+        font-weight: 400;
+        line-height: 1.25rem;
+        letter-spacing: 0.01786em;
+        margin-top: 10px;
+        margin-bottom: 0;
+      }
+    }
+  }
+  @media screen and (max-width: 1200px) {
+    .overlay {
+      > div {
+        .big-logo {
+          display: none;
+        }
+        .small-logo {
+          display: block;
+          margin: 0 auto;
+        }
+      }
+    }
+  }
+  @media (min-width: 769px) {
+    .background {
+      .bg-left {
+        width: 70%;
+      }
+      .bg-right {
+        width: calc(30% - 2px);
+      }
+    }
+    .overlay {
+      > div {
+        text-align: left;
+        position: absolute;
+        top: 43%;
+        margin-left: 10%;
+        h1 {
+          margin-top: 220px;
+        }
+      }
+      form {
+        margin-left: calc(70% - 215px);
+      }
+    }
+  }
+}
+@media screen and (max-width: 768px) {
+  .register-page {
+    .background {
+      display: none;
+    }
+
+    .overlay {
+      min-height: 100vh;
+      display: flex;
+      align-items: flex-end;
+      position: unset;
+      width: 100%;
+      margin-top: 100px;
+
+      > div {
+        position: absolute;
+        text-align: center;
+        width: 100%;
+        margin-left: 0;
+        h1 {
+          margin-top: 63px;
+          font-size: 20px;
+        }
+      }
+
+      form {
+        position: unset;
+        width: 100%;
+        background-color: #ffffff;
+        border-radius: 10px;
+        margin: 0 auto;
+        .q-field {
+          background: none;
+
+          .q-field__append {
+            border-left: none;
+            padding-left: 0;
+            padding-right: 0;
+
+            span {
+              font-size: 15px;
+              letter-spacing: 0;
+              color: #1a2d4c;
+            }
+          }
+        }
+
+        > div {
+          margin: 27.5px 0 0 0 !important;
+          height: 100%;
+          box-shadow: 0 2px 30px #9493b61a;
+          border-radius: 10px;
+          color: #ffffff;
+          padding: 25px 20px;
+
+          h1 {
+            font-weight: 600;
+            margin: 0;
+          }
+        }
+
+        .form-input {
+          &.q-field--focused .q-field__control:after {
+            border: none;
+            transform: initial;
+          }
+
+          .q-field__control {
+            transition: 0.3s all;
+            background-color: #ffffff;
+            padding: 0 20px;
+
+            input,
+            i {
+              opacity: 0.5;
+            }
+
+            &:before {
+              border: none;
+            }
+
+            &:after {
+              border: none;
+            }
+          }
+
+          &.q-field--focused .q-field__control {
+            background-color: #ffffff;
+
+            input,
+            i {
+              color: #1c1d21;
+              opacity: 1;
+            }
+          }
+        }
+
+        .form-actions {
+          > span {
+            &:focus {
+              outline: none;
+              text-decoration: underline;
+            }
+          }
+
+          .btn-sign-in {
+            width: 142px;
+            height: 42px;
+            border-radius: 20px;
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+// Quasar
+@import "~quasar/src/css/index";
+
+// Setup
+@import "setup/mixins";
+@import "setup/typography";
+@import "setup/variables";
+@import "setup/palette";
+
+// Basics
+@import "basics/base";
+@import "basics/layout";
+@import "basics/buttons";
+@import "basics/form";
+
+// Components
+@import "components/modal";
+@import "components/menu";
+@import "components/input";
+@import "components/card";
+@import "components/menu-item-options";
+
+// Views
+@import "views/login";
+@import "views/register";
+@import "views/settings";
+@import "views/profile";
+@import "views/dashboard";
+@import "views/restaurants";
+@import "views/menu";
+@import "views/analytics";
+@import "views/orders";
+@import "views/products";
+@import "views/qr-codes";
+@import "views/tab";

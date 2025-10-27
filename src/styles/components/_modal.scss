@@ -1,0 +1,48 @@
+.q-dialog {
+  .q-card {
+    box-shadow: none;
+    min-height: 200px;
+    width: 622px;
+    .q-bar {
+      background-color: #9493b6;
+      padding: 35px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      .q-btn {
+        border: 1px solid #ffffff;
+        border-radius: 8px;
+      }
+    }
+    .q-card__section {
+      padding: 35px 30px;
+      h2 {
+        font-size: 25px;
+        line-height: 35px;
+        font-weight: 600;
+      }
+    }
+  }
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+@media screen and (max-width: 426px) {
+  .q-dialog {
+    .q-card {
+      width: 100%;
+      position: fixed;
+      top: 245px;
+      bottom: 0;
+      .q-card__section {
+        .q-btn {
+          width: 100%;
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+}

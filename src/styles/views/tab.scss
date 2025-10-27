@@ -1,0 +1,30 @@
+.q-tab {
+  background-color: #f9fafc;
+  border-bottom: 1px solid #bdbdbd;
+  border-top: none;
+  .q-tab__label {
+    font-style: normal;
+    font-weight: 600;
+    color: #454545;
+    font-size: 24px;
+  }
+}
+.q-tab--active {
+  border: 1px solid #bdbdbd;
+  background-color: #f1f1f1;
+  border-bottom: none;
+  .q-tab__label {
+    font-weight: 400;
+    color: #bdbdbd;
+  }
+
+  &:first-child {
+    border-left: none;
+  }
+  &:last-child {
+    border-right: none;
+  }
+}
+.q-tab-panels {
+  background-color: transparent;
+}

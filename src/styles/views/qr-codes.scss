@@ -1,0 +1,67 @@
+.qr-codes {
+  body {
+    font-family: "Josefin Sans", sans-serif;
+  }
+  .card {
+    background-color: #f9fafc;
+    margin-bottom: 0 !important;
+  }
+  .qr-card-header {
+    margin: 0;
+    font-size: 20pt;
+    border: 2px solid #e45f0c;
+  }
+  .w-100 {
+    width: 100%;
+  }
+  .qr-col-3 {
+    padding: 0;
+    color: #fff;
+  }
+  .qr-col-9 {
+    margin: auto;
+    padding: 10px 0;
+  }
+  .qr-table-number {
+    background-color: #e45f0c;
+    color: #fff;
+    padding: 27px 0;
+  }
+  .qr-img {
+    width: 53.5%;
+    margin: 8px auto;
+  }
+  .qr-card-footer {
+    margin: 0;
+    padding: 0;
+    border: 2px solid #e45f0c;
+  }
+  .qr-payment-title {
+    font-size: 18pt;
+    font-weight: 600;
+  }
+  .payment-icons {
+    width: 80%;
+    margin: 20px auto;
+  }
+
+  .menu {
+    overflow: hidden;
+    box-sizing: border-box;
+  }
+  .menu > div {
+    transform: scale(0.9);
+  }
+
+  .qr-container {
+    width: 1200px;
+    margin: auto;
+    overflow: hidden;
+  }
+
+  .x-page {
+    display: flex !important;
+    height: 1112px;
+    overflow: hidden;
+  }
+}
